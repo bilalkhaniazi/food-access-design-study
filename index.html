@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Access Explorer | Muhammad Khan</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f7f7fa;
+            color: #25233a;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 28px;
+        }
+
+        header {
+            background: #25233a;
+            color: white;
+            padding: 65px 0;
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #c7b8ed;
+        }
+
+        h1 {
+            font-size: clamp(32px, 5vw, 52px);
+            line-height: 1.15;
+            margin: 18px 0;
+        }
+
+        h2 {
+            font-size: 25px;
+            line-height: 1.3;
+        }
+
+        header p {
+            max-width: 750px;
+            color: #dddce6;
+        }
+
+        .author {
+            margin-top: 28px;
+            font-size: 14px;
+        }
+
+        section {
+            padding: 28px 0;
+        }
+
+        .statistics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .stat, .project {
+            background: white;
+            border: 1px solid #e1dfe8;
+            border-radius: 10px;
+            padding: 26px;
+        }
+
+        .stat strong {
+            display: block;
+            font-size: 32px;
+            color: #6950a1;
+        }
+
+        .stat span {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .version {
+            color: #6950a1;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 22px;
+            margin-top: 15px;
+            border-radius: 5px;
+            background: #6950a1;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #503981;
+        }
+
+        .finding {
+            border-left: 3px solid #6950a1;
+            padding: 5px 20px;
+            margin: 25px 0;
+        }
+
+        a {
+            color: #6950a1;
+        }
+
+        footer {
+            margin-top: 35px;
+            padding: 30px 0;
+            border-top: 1px solid #ddd;
+            font-size: 13px;
+            color: #666;
+        }
+
+        @media (max-width: 700px) {
+            .statistics, .projects {
+                grid-template-columns: 1fr;
+            }
+
+            header {
+                padding: 40px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <div class="eyebrow">
+            CIS 671 · Information Visualization · Fall 2026
+        </div>
+
+        <h1>Food Access Explorer</h1>
+
+        <p>
+            A miniature design study examining economic and
+            transportation barriers to food accessibility
+            across American communities.
+        </p>
+
+        <div class="author">
+            Muhammad Khan<br>
+            Grand Valley State University
+        </div>
+    </div>
+</header>
+
+<main class="container">
+
+    <section>
+        <h2>Project Overview</h2>
+
+        <p>
+            Geographic proximity to grocery stores does not
+            fully explain differences in food accessibility.
+            Economic disadvantage, vehicle availability,
+            and population size introduce additional
+            considerations for public policy.
+        </p>
+
+        <p>
+            This project investigates these relationships
+            through two interactive visualization systems
+            developed using Python, Pandas, and Altair.
+        </p>
+
+        <div class="statistics">
+            <div class="stat">
+                <strong>3,142</strong>
+                <span>County-level records</span>
+            </div>
+
+            <div class="stat">
+                <strong>35.19M</strong>
+                <span>Affected residents at one mile</span>
+            </div>
+
+            <div class="stat">
+                <strong>1.94M</strong>
+                <span>Affected residents at ten miles</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Interactive Visualizations</h2>
+
+        <div class="projects">
+
+            <article class="project">
+                <div class="version">VERSION 01</div>
+
+                <h2>Geographic and Transportation Barriers</h2>
+
+                <p>
+                    Explore differences between states and
+                    counties, investigate transportation
+                    barriers, and compare food accessibility
+                    at different distance thresholds.
+                </p>
+
+                <ul>
+                    <li>State-level comparisons</li>
+                    <li>County-level rankings</li>
+                    <li>Economic and transportation relationships</li>
+                    <li>Coordinated interactive views</li>
+                </ul>
+
+                <a class="button"
+                   href="food_access_v1.html"
+                   target="_blank"
+                   rel="noopener">
+                    Explore Version 1
+                </a>
+            </article>
+
+            <article class="project">
+                <div class="version">VERSION 02</div>
+
+                <h2>Severity, Scale and Policy Prioritization</h2>
+
+                <p>
+                    Compare proportional disadvantage with
+                    the absolute number of affected residents.
+                    This iteration addresses limitations
+                    identified during the original investigation.
+                </p>
+
+                <ul>
+                    <li>Proportional severity rankings</li>
+                    <li>Affected population rankings</li>
+                    <li>Logarithmic scatter plot</li>
+                    <li>Coordinated county highlighting</li>
+                </ul>
+
+                <a class="button"
+                   href="food_access_v2.html"
+                   target="_blank"
+                   rel="noopener">
+                    Explore Version 2
+                </a>
+            </article>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>Selected Findings</h2>
+
+        <div class="finding">
+            <h3>Geographic differences</h3>
+            <p>
+                Mississippi recorded the highest statewide
+                affected percentage at the one-mile threshold,
+                while South Dakota ranked highest at ten miles.
+            </p>
+        </div>
+
+        <div class="finding">
+            <h3>Economic and transportation barriers</h3>
+            <p>
+                County-level economic and transportation
+                barriers exhibited a positive association.
+                National Pearson correlation coefficients
+                were approximately 0.55 at both thresholds.
+            </p>
+        </div>
+
+        <div class="finding">
+            <h3>Severity versus population impact</h3>
+            <p>
+                None of the ten highest-ranking counties
+                by proportional severity appeared among
+                the ten highest-ranking counties by affected
+                population at either national distance threshold.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Design Methodology</h2>
+
+        <p>
+            The project follows a miniature design study
+            methodology consisting of learning, winnowing,
+            discovery, design, implementation, deployment,
+            iteration, and reflection.
+        </p>
+
+        <p>
+            The second visualization was developed in response
+            to findings from the first deployment, demonstrating
+            how analytical observations can inform subsequent
+            visualization design decisions.
+        </p>
+    </section>
+
+    <section>
+        <h2>Data and Limitations</h2>
+
+        <p>
+            The analysis uses historical USDA food-access
+            data distributed through the CORGIS dataset collection.
+            The findings describe historical geographic
+            accessibility rather than present-day conditions.
+            Statistical associations should not be interpreted
+            as causal relationships.
+        </p>
+
+        <ul>
+            <li>
+                <a href="https://corgis-edu.github.io/corgis/csv/food_access/">
+                    CORGIS Food Access Dataset
+                </a>
+            </li>
+            <li>
+                <a href="https://www.ers.usda.gov/data-products/food-access-research-atlas/">
+                    USDA Food Access Research Atlas
+                </a>
+            </li>
+        </ul>
+    </section>
+
+    <footer>
+        Muhammad Khan · Grand Valley State University<br>
+        CIS 671 Information Visualization · Fall 2026<br>
+        Individual academic design study
+    </footer>
+
+</main>
+
+</body>
+</html>
